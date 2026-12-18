@@ -1,17 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="An endpoint taken from 30 seconds to 2 seconds, drawn to scale. Before, five API calls ran one after another. After, the independent calls ran at the same time and rarely changing responses came from a cache.">
-<style>.s{transform-box:fill-box;transform-origin:left}.s0{animation:r0 9s linear infinite}@keyframes r0{0%,0%{transform:scaleX(0)}15%,100%{transform:scaleX(1)}}.s1{animation:r1 9s linear infinite}@keyframes r1{0%,15%{transform:scaleX(0)}30%,100%{transform:scaleX(1)}}.s2{animation:r2 9s linear infinite}@keyframes r2{0%,30%{transform:scaleX(0)}45%,100%{transform:scaleX(1)}}.s3{animation:r3 9s linear infinite}@keyframes r3{0%,45%{transform:scaleX(0)}60%,100%{transform:scaleX(1)}}.s4{animation:r4 9s linear infinite}@keyframes r4{0%,60%{transform:scaleX(0)}75%,100%{transform:scaleX(1)}}
-.f{transform-box:fill-box;transform-origin:left;animation:f 9s linear infinite}@keyframes f{0%{transform:scaleX(0)}5%,100%{transform:scaleX(1)}}
-.fd{animation:fd 9s linear infinite}@keyframes fd{0%,5%{opacity:0}7%,100%{opacity:1}}
-.sd{animation:sd 9s linear infinite}@keyframes sd{0%,75%{opacity:0}77%,100%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.s,.f,.fd,.sd{animation:none!important}}</style>
-<rect x="1" y="1" width="998" height="298" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
-<text x="40" y="52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">One endpoint, 30 seconds to 2</text>
-<text x="40" y="84" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="20" fill="#f0883e">before: five APIs, one after another</text>
-<text class="sd" x="960" y="84" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#f0883e">30 s</text>
-<rect x="42" y="96" width="180" height="52" rx="6" fill="#3a2a1d"/><rect class="s s0" x="42" y="96" width="180" height="52" rx="6" fill="#f0883e"/><rect x="226" y="96" width="180" height="52" rx="6" fill="#3a2a1d"/><rect class="s s1" x="226" y="96" width="180" height="52" rx="6" fill="#f0883e"/><rect x="410" y="96" width="180" height="52" rx="6" fill="#3a2a1d"/><rect class="s s2" x="410" y="96" width="180" height="52" rx="6" fill="#f0883e"/><rect x="594" y="96" width="180" height="52" rx="6" fill="#3a2a1d"/><rect class="s s3" x="594" y="96" width="180" height="52" rx="6" fill="#f0883e"/><rect x="778" y="96" width="180" height="52" rx="6" fill="#3a2a1d"/><rect class="s s4" x="778" y="96" width="180" height="52" rx="6" fill="#f0883e"/><text x="132" y="130" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="21" font-weight="600" fill="#f0f6fc">API 1</text><text x="316" y="130" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="21" font-weight="600" fill="#f0f6fc">API 2</text><text x="500" y="130" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="21" font-weight="600" fill="#f0f6fc">API 3</text><text x="684" y="130" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="21" font-weight="600" fill="#f0f6fc">API 4</text><text x="868" y="130" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="21" font-weight="600" fill="#f0f6fc">API 5</text>
-<text x="40" y="192" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="20" fill="#3fb950">after: independent calls together, stable responses cached</text>
-<rect x="42" y="204" width="916" height="52" rx="6" fill="#1b3324" opacity=".45"/>
-<rect class="f" x="42" y="204" width="61" height="52" rx="6" fill="#3fb950"/>
-<text class="fd" x="117" y="239" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#3fb950">2 s, done</text>
-<text x="960" y="284" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9da7b3">Both bars drawn to the same scale</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" role="img" aria-label="Inditex endpoint optimization: 30 seconds down to 2 seconds drawn to scale">
+<style>
+  .s { transform-box: fill-box; transform-origin: left; }
+  .s0 { animation: r0 8.5s linear infinite; }
+  .s1 { animation: r1 8.5s linear infinite; }
+  .s2 { animation: r2 8.5s linear infinite; }
+  .s3 { animation: r3 8.5s linear infinite; }
+  .s4 { animation: r4 8.5s linear infinite; }
+  @keyframes r0 { 0% { transform: scaleX(0); } 14%, 100% { transform: scaleX(1); } }
+  @keyframes r1 { 0%, 14% { transform: scaleX(0); } 28%, 100% { transform: scaleX(1); } }
+  @keyframes r2 { 0%, 28% { transform: scaleX(0); } 42%, 100% { transform: scaleX(1); } }
+  @keyframes r3 { 0%, 42% { transform: scaleX(0); } 56%, 100% { transform: scaleX(1); } }
+  @keyframes r4 { 0%, 56% { transform: scaleX(0); } 70%, 100% { transform: scaleX(1); } }
+  .t0 { animation: tx0 8.5s linear infinite; }@keyframes tx0 { 0%, 6% { fill: #f3c7ae; } 8%, 99% { fill: #ffffff; } 100% { fill: #f3c7ae; } }.t1 { animation: tx1 8.5s linear infinite; }@keyframes tx1 { 0%, 20% { fill: #f3c7ae; } 22%, 99% { fill: #ffffff; } 100% { fill: #f3c7ae; } }.t2 { animation: tx2 8.5s linear infinite; }@keyframes tx2 { 0%, 34% { fill: #f3c7ae; } 36%, 99% { fill: #ffffff; } 100% { fill: #f3c7ae; } }.t3 { animation: tx3 8.5s linear infinite; }@keyframes tx3 { 0%, 48% { fill: #f3c7ae; } 50%, 99% { fill: #ffffff; } 100% { fill: #f3c7ae; } }.t4 { animation: tx4 8.5s linear infinite; }@keyframes tx4 { 0%, 62% { fill: #f3c7ae; } 64%, 99% { fill: #ffffff; } 100% { fill: #f3c7ae; } }
+  .f { transform-box: fill-box; transform-origin: left; animation: f 8.5s linear infinite; }
+  @keyframes f { 0% { transform: scaleX(0); } 5.5%, 100% { transform: scaleX(1); } }
+  .sd { animation: sd 8.5s linear infinite; }
+  @keyframes sd { 0%, 69% { opacity: 0.5; } 72%, 100% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .s, .f, .sd, .t0, .t1, .t2, .t3, .t4 { animation: none !important; opacity: 1 !important; transform: none !important; } .t0, .t1, .t2, .t3, .t4 { fill: #ffffff !important; } }
+</style>
+<defs>
+  <clipPath id="c0"><rect x="36.0" y="84" width="158" height="36" rx="7"/></clipPath><clipPath id="c1"><rect x="198.5" y="84" width="158" height="36" rx="7"/></clipPath><clipPath id="c2"><rect x="361.0" y="84" width="158" height="36" rx="7"/></clipPath><clipPath id="c3"><rect x="523.5" y="84" width="158" height="36" rx="7"/></clipPath><clipPath id="c4"><rect x="686.0" y="84" width="158" height="36" rx="7"/></clipPath>
+  <clipPath id="cf"><rect x="36" y="160" width="54" height="36" rx="7"/></clipPath>
+</defs>
+
+<rect x="1" y="1" width="878" height="262" rx="14" fill="#11131b" stroke="#262b3d" stroke-width="1.5"/>
+
+<!-- Header -->
+<text x="36" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#eef2f7">Endpoint latency  ·  30 s &#8594; 2 s</text>
+<text x="844" y="34" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8590a6">Millions of rows · 5 upstream APIs</text>
+<line x1="36" y1="48" x2="844" y2="48" stroke="#1f2433" stroke-width="1"/>
+
+<!-- Before label -->
+<text x="36" y="72" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="600" fill="#f97316">BEFORE · sequential calls in one monolith method</text>
+<text class="sd" x="844" y="72" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#f97316">30.0 s</text>
+
+<!-- Sequential bars -->
+<rect x="36.0" y="84" width="158" height="36" rx="7" fill="#2c1c14" stroke="#262b3d" stroke-width="1"/><g clip-path="url(#c0)"><rect class="s s0" x="36.0" y="84" width="158" height="36" fill="#f97316"/></g><text class="t0" x="115.0" y="106" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#f3c7ae">API 1</text><rect x="198.5" y="84" width="158" height="36" rx="7" fill="#2c1c14" stroke="#262b3d" stroke-width="1"/><g clip-path="url(#c1)"><rect class="s s1" x="198.5" y="84" width="158" height="36" fill="#f97316"/></g><text class="t1" x="277.5" y="106" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#f3c7ae">API 2</text><rect x="361.0" y="84" width="158" height="36" rx="7" fill="#2c1c14" stroke="#262b3d" stroke-width="1"/><g clip-path="url(#c2)"><rect class="s s2" x="361.0" y="84" width="158" height="36" fill="#f97316"/></g><text class="t2" x="440.0" y="106" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#f3c7ae">API 3</text><rect x="523.5" y="84" width="158" height="36" rx="7" fill="#2c1c14" stroke="#262b3d" stroke-width="1"/><g clip-path="url(#c3)"><rect class="s s3" x="523.5" y="84" width="158" height="36" fill="#f97316"/></g><text class="t3" x="602.5" y="106" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#f3c7ae">API 4</text><rect x="686.0" y="84" width="158" height="36" rx="7" fill="#2c1c14" stroke="#262b3d" stroke-width="1"/><g clip-path="url(#c4)"><rect class="s s4" x="686.0" y="84" width="158" height="36" fill="#f97316"/></g><text class="t4" x="765.0" y="106" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#f3c7ae">API 5</text>
+
+<!-- After label -->
+<text x="36" y="148" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="600" fill="#34d399">AFTER · split methods, parallel fan-out + response cache</text>
+<text x="844" y="148" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="11" fill="#8590a6">Same 30 s scale</text>
+
+<!-- Full scale track -->
+<rect x="36" y="160" width="808" height="36" rx="7" fill="#102820" stroke="#1f2433" stroke-width="1"/>
+<g clip-path="url(#cf)">
+  <rect class="f" x="36" y="160" width="54" height="36" fill="#34d399"/>
+</g>
+<text x="102" y="183" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#34d399">2.0 s</text>
+<rect x="154" y="167" width="84" height="22" rx="11" fill="#261d10" stroke="#6b4712" stroke-width="1"/>
+<text x="196" y="181.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="700" fill="#f59e0b">15&#215; faster</text>
+
+<!-- Breakdown panel sitting cleanly inside the unused right track -->
+<rect x="256" y="164" width="582" height="28" rx="6" fill="#171a26" stroke="#262b3d" stroke-width="1"/>
+<text x="270" y="182" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#8590a6">HOW:</text>
+<rect x="310" y="169" width="184" height="18" rx="4" fill="#102820" stroke="#1f614a" stroke-width="1"/>
+<text x="402" y="181.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" font-weight="600" fill="#34d399">API 1, 2, 3 · parallel</text>
+<text x="504" y="182" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#8590a6">+</text>
+<rect x="520" y="169" width="176" height="18" rx="4" fill="#0f2627" stroke="#1d5c5a" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="608" y="181.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" font-weight="600" fill="#2dd4bf">API 4 &amp; 5 · cache hit</text>
+<text x="826" y="181.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" fill="#8590a6">refactored</text>
+
+<!-- Scale ruler ticks -->
+<line x1="36" y1="214" x2="844" y2="214" stroke="#1f2433" stroke-width="1"/>
+<text x="36" y="232" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" fill="#8590a6">0s</text>
+<text x="197" y="232" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" fill="#8590a6">6s</text>
+<text x="359" y="232" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" fill="#8590a6">12s</text>
+<text x="521" y="232" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" fill="#8590a6">18s</text>
+<text x="682" y="232" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" fill="#8590a6">24s</text>
+<text x="844" y="232" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="10" fill="#8590a6">30s</text>
+<text x="440" y="250" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" fill="#8590a6">Independent upstream calls run concurrently while stable reference payloads serve from cache.</text>
 </svg>
