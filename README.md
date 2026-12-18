@@ -18,32 +18,31 @@
 
 ### BNP Paribas — Legal archiving <sub>via KCS iT · 2025 – present · Lisbon</sub>
 
-- Migrate legacy clients onto the new archiving implementation and onboard new clients across Java 6, 8, and 17.
-- Built Jenkins pipeline stages for vulnerability and obsolescence scanning; manage releases, deployments, and Linux servers.
+- Lead client migrations from legacy archiving systems onto the newer platform and onboard new banking clients across Java 6, 8, and 17 with Oracle.
+- Re-architected a Spring Boot 3 / Java 17 REST service wrapping **Dell EMC Centera** (a legacy CAS storage solution over native JNI) — eliminating native handle leaks, adding bounded async blob streaming for multi-GB files, retry/failover controls, and unit test coverage.
+- Built and standardized Jenkins (Kubernetes) → Artifactory → Ansible delivery pipelines with automated SonarQube, Fortify, and Nexus IQ vulnerability and obsolescence gates.
+- Reworked scheduled Oracle SQL reporting jobs (replacing failing ORM queries with native SQL zipped CSV exports) and handle releases and Linux server operations.
 
-### Inditex — Retail backend <sub>via NTT DATA · 2022 – 2025 · Remote</sub>
+### Inditex — Commercial analytics <sub>via NTT DATA · 2022 – 2025 · Remote</sub>
 
-- Built and optimized high-scale Java 17 & Spring Boot REST and GraphQL APIs, diagnosing and resolving critical production incidents.
-- Built large-scale product PDF reporting via chunked Playwright rendering, PDFBox assembly, and Azure Blob Storage.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/race-dark.svg">
-  <img src="assets/race-light.svg" alt="Endpoint latency reduced from 30 seconds to 2 seconds over millions of rows by parallelizing independent upstream calls, refactoring a monolith method, and caching stable responses." width="100%">
-</picture>
+- Built and maintained Java 17 / Spring Boot backend services (hexagonal architecture, REST, GraphQL, MongoDB) powering internal sales, sizing, and warehouse stock analytics across retail brands.
+- Led development of a Playwright + `pdf-lib` PDF rendering microservice — managing authenticated headless Chromium contexts, DOM/font readiness detection, zombie process cleanup, Grafana metrics, and custom Docker base images.
+- Built a JSON-to-Excel reporting pipeline with Apache POI (cached cell styles, dynamic column sizing) backed by Azure Blob Storage.
+- Profiled slow warehouse stock breakdown endpoints and batched repeated distribution-center lookups to reduce latency.
 
 ## How I work
 
 - **Modular backends** — Strong boundaries over premature microservices: dependency-inverted seams, automated architectural gates, and end-to-end ownership from schema to production.
 - **Self-hosted operations** — Running real services on my own Linux server behind Caddy TLS, hardened non-root containers, Prometheus/Grafana observability, and nightly encrypted backups with restore drills.
-- **Programming with agents** — Treating coding agents as disciplined collaborators backed by deterministic guardrails: concise living specs, custom hooks, import/size/security gates, and dual-provider LLM tooling.
+- **AI-assisted engineering** — Using LLMs and coding agents as practical engineering multipliers — from analyzing legacy codebases, refactoring, and test/doc generation to building structured AI features (`pgvector` retrieval, dual OpenAI/Gemini routing) backed by deterministic guardrails (living specs, hooks, and CI import/size/security gates).
 
 ## Stack
 
 | Layer | Tools |
 | :--- | :--- |
-| **Backend** | Java (8 / 17 / 25), Spring Boot (3 / 4), Spring Security, JPA / Hibernate, REST, GraphQL, Maven, JUnit, Mockito |
-| **Data & AI** | PostgreSQL + pgvector, Oracle, MongoDB, Redis, OpenAI & Gemini APIs, Playwright, Apache PDFBox |
-| **Infra & Ops** | Docker, Caddy, Linux, Jenkins, GitHub Actions, Ansible, Prometheus, Grafana, Cloudflare R2, Fail2ban |
+| **Backend** | Java (6 / 8 / 17 / 25), Spring Boot (3 / 4), Spring Security, JPA / Hibernate, REST, GraphQL, Node.js, Maven, JUnit, Mockito |
+| **Data & AI** | PostgreSQL + pgvector, Oracle, MongoDB, Redis, OpenAI & Gemini APIs, Playwright, Apache PDFBox, Apache POI |
+| **Infra & Ops** | Docker, Caddy, Linux, Jenkins, GitHub Actions, Ansible, SonarQube, Prometheus, Grafana, Cloudflare R2, Azure Blob |
 | **Clients** | React, TypeScript, Vite, Expo / Kotlin (Android), Tauri / Rust (desktop) |
 
 ## Contact
