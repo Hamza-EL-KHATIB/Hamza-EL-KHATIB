@@ -33,7 +33,7 @@
 ### Inditex — Commercial analytics <sub>via NTT DATA · 2022 – 2025 · Remote</sub>
 
 - Built and maintained Java 17 / Spring Boot backend services (REST, GraphQL, MongoDB) powering internal sales, sizing and warehouse stock analytics across retail brands.
-- Built the PDF generation service for long product ranking reports (Node.js, Playwright + `pdf-lib`) — managing authenticated headless Chromium contexts, DOM/font readiness detection, zombie process cleanup, Grafana metrics and custom Docker base images.
+- Built the PDF generation service for long product ranking reports (Node.js, Playwright + `pdf-lib`) — managing authenticated headless Chromium contexts, DOM/font readiness detection, zombie process cleanup and Grafana metrics.
 - Added a caching layer for API responses that change only once a day.
 - Was on the production incident rotation; diagnosed and resolved critical production issues.
 
