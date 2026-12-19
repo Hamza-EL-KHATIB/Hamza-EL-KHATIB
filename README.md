@@ -5,10 +5,10 @@
 
 ## Building
 
-<a href="https://hamzaelkhatib.com"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/helk-dark.svg">
   <img src="assets/helk-light.svg" alt="HELK Platform — A self-hosted personal OS with 14 apps behind one account, built on Java 25, Spring Boot 4, Postgres with pgvector, React, Android, and a Rust/Tauri desktop companion." width="100%">
-</picture></a>
+</picture>
 
 <br>
 
